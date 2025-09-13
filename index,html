@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Galeria de Satélites de Papel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Construa seu Próprio Satélite de Papel!</h1>
+        <p>Projetos da Mini-Mensa</p>
+    </header>
+
+    <main>
+        <section class="downloads-section">
+            <h2>Projetos de Satélites para Download</h2>
+            <p>Escolha um dos projetos abaixo para começar a sua construção:</p>
+            <ul>
+                <li><a href="projetos/sputnik-1.pdf" download>Sputnik 1 (PDF)</a></li>
+                <li><a href="projetos/hubble.pdf" download>Telescópio Hubble (PDF)</a></li>
+                </ul>
+        </section>
+
+        <section class="upload-section">
+            <h2>Envie sua Criação!</h2>
+            <p>Faça o upload da foto do seu satélite de papel para a nossa galeria.</p>
+            <form id="uploadForm" enctype="multipart/form-data">
+                <label for="nome">Nome do Jovem da Mini-Mensa:</label>
+                <input type="text" id="nome" name="nome" required>
+                
+                <label for="numeroMB">Número MB:</label>
+                <input type="text" id="numeroMB" name="numeroMB" required>
+                
+                <label for="data">Data da Publicação:</label>
+                <input type="date" id="data" name="data" required>
+                
+                <label for="foto">Faça o upload da sua foto:</label>
+                <input type="file" id="foto" name="foto" accept="image/*" required>
+                
+                <button type="submit">Enviar Foto</button>
+            </form>
+            <div id="uploadStatus"></div>
+        </section>
+
+        <section class="gallery-section">
+            <h2>Galeria de Satélites</h2>
+            <p>Confira as incríveis criações de outros jovens da Mini-Mensa!</p>
+            <div id="galeria-container" class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://res.cloudinary.com/SEU_CLOUD_NAME/image/upload/v123456789/2025-09-13_Joao_MB12345.jpg" alt="Satélite de Papel">
+                    <p><strong>Nome:</strong> João da Silva</p>
+                    <p><strong>Número MB:</strong> 12345</p>
+                    <p><strong>Publicado em:</strong> 13/09/2025</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Mini-Mensa. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
